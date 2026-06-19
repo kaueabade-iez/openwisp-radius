@@ -37,16 +37,15 @@ setup(
     install_requires=[
         (
             "openwisp-notifications @"
-            "https://github.com/openwisp/openwisp-notifications/"
-            "archive/refs/heads/1.3.tar.gz"
+            " git+https://github.com/kaueabade-iez/openwisp-notifications.git@testing"
         ),
         (
             "openwisp-users @"
-            "https://github.com/openwisp/openwisp-users/archive/refs/heads/1.3.tar.gz"
+            " git+https://github.com/kaueabade-iez/openwisp-users.git@testing"
         ),
         (
             "openwisp-utils[rest,celery] @"
-            "https://github.com/openwisp/openwisp-utils/archive/refs/heads/1.3.tar.gz"
+            " git+https://github.com/kaueabade-iez/openwisp-utils.git@testing"
         ),
         "passlib~=1.7.1",
         "djangorestframework-link-header-pagination~=0.1.1",
